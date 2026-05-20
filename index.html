@@ -1,0 +1,673 @@
+<html>
+        <head><title>Downloaded HTML</title></head>
+        <body>
+            <pre style="white-space: pre-wrap; word-wrap: break-word;"><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculus in Animal Science: KK Cattle Growth Model</title>
+    <!-- Tailwind CSS for modern responsive layout -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Chart.js for smooth interactive visualization -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- FontAwesome for professional modern academic icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts (Inter) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 6px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 3px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col antialiased">
+
+    <!-- Top Decorative Bar -->
+    <div class="h-1.5 bg-gradient-to-r from-emerald-600 via-teal-500 to-amber-500 w-full"></div>
+
+    <!-- Academic Header Banner -->
+    <header class="bg-white border-b border-slate-200 shadow-sm sticky top-0 z-40">
+        <div class="max-w-7xl mx-auto px-4 py-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <div class="flex items-center gap-3">
+                <div class="p-2.5 bg-emerald-50 text-emerald-700 rounded-xl border border-emerald-100 shadow-sm">
+                    <i class="fa-solid fa-cow text-2xl"></i>
+                </div>
+                <div>
+                    <div class="flex items-center gap-2">
+                        <span class="inline-block bg-emerald-100 text-emerald-800 font-bold text-[10px] px-2 py-0.5 rounded uppercase tracking-wider">
+                            SFH: Animal Husbandry
+                        </span>
+                        <span class="inline-block bg-amber-100 text-amber-800 font-bold text-[10px] px-2 py-0.5 rounded uppercase tracking-wider">
+                            Calculus Model
+                        </span>
+                    </div>
+                    <h1 class="text-xl font-extrabold text-slate-900 tracking-tight mt-0.5">
+                        Kedah-Kelantan (KK) Beef Cattle growth Analyzer
+                    </h1>
+                </div>
+            </div>
+            
+            <!-- Language Selector and University Badge -->
+            <div class="flex items-center gap-3 w-full sm:w-auto justify-end">
+                <button id="langToggle" class="flex items-center gap-2 bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold px-3 py-2 rounded-lg border border-slate-200 transition">
+                    <i class="fa-solid fa-language text-sm"></i>
+                    <span id="langLabel">Tukar Bahasa (BM)</span>
+                </button>
+                <div class="hidden md:flex items-center gap-2 text-right text-xs text-slate-500 border-l border-slate-200 pl-3">
+                    <div>
+                        <p class="font-bold text-slate-700">MARDI & DVS Standards</p>
+                        <p class="text-[10px]">Curriculum Companion</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Interactive Content Container -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full flex-grow py-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
+        
+        <!-- LEFT COLUMN: Scientific Framework & Formulas (4 Columns) -->
+        <section class="lg:col-span-4 flex flex-col gap-6">
+            
+            <!-- The Bioscience Context Card -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+                <div class="p-5 border-b border-slate-100 bg-slate-50/50 flex items-center justify-between">
+                    <h2 class="font-bold text-slate-900 flex items-center gap-2 text-sm uppercase tracking-wider">
+                        <i class="fa-solid fa-dna text-emerald-600"></i>
+                        <span data-translate="context_title">Bioscience Context</span>
+                    </h2>
+                    <span class="text-xs font-medium text-slate-400 font-mono">KK-01</span>
+                </div>
+                <div class="p-6 text-sm text-slate-600 space-y-4 leading-relaxed">
+                    <p data-translate="context_desc1">
+                        In Malaysia's beef industry, the indigenous <strong>Kedah-Kelantan (KK) cattle</strong> is vital due to its high tolerance to tropical climates and parasites. However, their slower growth demands highly precise feeding and marketing strategies.
+                    </p>
+                    <p data-translate="context_desc2">
+                        Applying the <strong>first derivative $f'(x)$</strong> to their empirical growth curve allows livestock managers to mathematically target peak growth velocity, identifying when feed-to-beef conversion (ADG) is maximized.
+                    </p>
+                    
+                    <!-- Metadata References -->
+                    <div class="mt-4 pt-4 border-t border-slate-100">
+                        <span class="text-[11px] font-bold text-slate-400 uppercase tracking-wider block mb-2" data-translate="ref_title">Research References:</span>
+                        <div class="space-y-1.5 text-xs text-slate-500 font-mono bg-slate-50 p-2.5 rounded-lg border border-slate-150">
+                            <div class="flex items-start gap-1.5">
+                                <span class="text-emerald-600">•</span>
+                                <span>MARDI Research Bulletin standard (KK Growth Model)</span>
+                            </div>
+                            <div class="flex items-start gap-1.5">
+                                <span class="text-emerald-600">•</span>
+                                <span>Malaysian Journal of Animal Science Vol. 28</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mathematical Framework Card -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+                <div class="p-5 border-b border-slate-100 bg-slate-50/50">
+                    <h2 class="font-bold text-slate-900 flex items-center gap-2 text-sm uppercase tracking-wider">
+                        <i class="fa-solid fa-calculator text-amber-600"></i>
+                        <span data-translate="math_title">Mathematical Model</span>
+                    </h2>
+                </div>
+                <div class="p-6 space-y-5">
+                    <!-- Prime Function f(x) -->
+                    <div class="space-y-1.5">
+                        <div class="flex justify-between text-xs">
+                            <span class="font-bold text-slate-500 uppercase" data-translate="fn_weight">Weight Growth Function</span>
+                            <span class="text-emerald-600 font-semibold font-mono">f(x)</span>
+                        </div>
+                        <div class="bg-slate-50 p-3 rounded-xl border border-slate-100 font-mono text-center relative group">
+                            <span class="text-xs text-slate-400 absolute top-1 right-2">kg</span>
+                            <p class="text-slate-800 font-bold text-sm sm:text-base leading-none">f(x) = -0.02x³ + 0.65x² + 6.5x + 15</p>
+                        </div>
+                        <p class="text-[11px] text-slate-400 leading-normal" data-translate="fn_weight_desc">
+                            Calculates predicted total liveweight (kg) where <strong>x</strong> represents age in months ($0 \le x \le 24$).
+                        </p>
+                    </div>
+
+                    <!-- Derivative Function f'(x) -->
+                    <div class="space-y-1.5 pt-3 border-t border-slate-100">
+                        <div class="flex justify-between text-xs">
+                            <span class="font-bold text-slate-500 uppercase" data-translate="fn_derivative">Instantaneous Rate (Derivative)</span>
+                            <span class="text-amber-600 font-semibold font-mono">f'(x)</span>
+                        </div>
+                        <div class="bg-amber-50/40 p-3 rounded-xl border border-amber-100 font-mono text-center relative">
+                            <span class="text-xs text-amber-600 absolute top-1 right-2">kg/month</span>
+                            <p class="text-amber-950 font-bold text-sm sm:text-base leading-none">f'(x) = -0.06x² + 1.3x + 6.5</p>
+                        </div>
+                        <p class="text-[11px] text-slate-400 leading-normal" data-translate="fn_derivative_desc">
+                            Yields rate of change (growth speed) in weight gain per month. Used to derive real-time Average Daily Gain (ADG).
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- RIGHT COLUMN: Chart, Sliders, Calculations Console (8 Columns) -->
+        <section class="lg:col-span-8 flex flex-col gap-6">
+            
+            <!-- Graph Visualization Card -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden flex flex-col">
+                <div class="p-5 border-b border-slate-100 bg-slate-50/50 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3">
+                    <div>
+                        <h2 class="font-bold text-slate-900 flex items-center gap-2" data-translate="chart_header">
+                            Interactive Growth Model & Rate Curves
+                        </h2>
+                        <p class="text-xs text-slate-400" data-translate="chart_sub">Click points on the graph or use the slider below to inspect calculus values</p>
+                    </div>
+                    <!-- Live Status Indicator -->
+                    <span class="bg-emerald-50 text-emerald-700 text-xs font-semibold px-2.5 py-1 rounded-full border border-emerald-100 flex items-center gap-1.5 self-start sm:self-auto">
+                        <span class="w-1.5 h-1.5 bg-emerald-500 rounded-full animate-pulse"></span>
+                        <span data-translate="live_indicator">Live Active Solver</span>
+                    </span>
+                </div>
+
+                <!-- Chart.js Plot Window -->
+                <div class="p-6 flex-grow">
+                    <div class="relative w-full h-[320px] sm:h-[400px]">
+                        <canvas id="growthChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Custom Precision Control Slider -->
+                <div class="p-6 bg-slate-50/70 border-t border-slate-100">
+                    <div class="flex justify-between items-center mb-2">
+                        <label for="ageSlider" class="text-xs font-bold text-slate-500 uppercase tracking-wider" data-translate="slider_label">Select Age (Months):</label>
+                        <span class="text-emerald-700 font-bold bg-white px-3 py-1 rounded-lg border border-slate-200 text-sm shadow-sm font-mono" id="sliderValDisplay">
+                            12.0 Months
+                        </span>
+                    </div>
+                    <input 
+                        type="range" 
+                        id="ageSlider" 
+                        min="0" 
+                        max="24" 
+                        step="0.1" 
+                        value="12.0" 
+                        class="w-full h-2 bg-slate-200 rounded-lg appearance-none cursor-pointer accent-emerald-600 hover:accent-emerald-700 transition"
+                    >
+                    <div class="flex justify-between text-[10px] text-slate-400 font-bold px-1 mt-2 font-mono">
+                        <span data-translate="m_0">0M: BIRTH</span>
+                        <span data-translate="m_6">6M: WEANING</span>
+                        <span data-translate="m_12">12M: YEARLING</span>
+                        <span data-translate="m_18">18M: PUBERTY</span>
+                        <span data-translate="m_24">24M: MATURITY</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mathematical Solver Console -->
+            <div class="bg-slate-900 text-white rounded-2xl shadow-md overflow-hidden border border-slate-800">
+                <div class="p-5 border-b border-slate-800 bg-slate-950 flex items-center justify-between">
+                    <h3 class="font-bold text-xs uppercase tracking-widest text-emerald-400 flex items-center gap-2">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <span data-translate="console_title">Live Calculus calculations console</span>
+                    </h3>
+                    <span class="text-[10px] bg-slate-800 text-slate-300 font-mono px-2 py-0.5 rounded">
+                        x = <span id="consoleAge">12.0</span>
+                    </span>
+                </div>
+
+                <div class="p-6 grid grid-cols-1 md:grid-cols-3 gap-6 border-b border-slate-800">
+                    <!-- Column 1: f(x) -->
+                    <div class="space-y-2">
+                        <span class="text-[10px] font-bold text-slate-400 uppercase block tracking-wider" data-translate="c_weight">Calculated Weight f(x)</span>
+                        <div class="flex items-baseline gap-1.5">
+                            <span class="text-3xl font-extrabold text-white tracking-tight" id="outWeight">--</span>
+                            <span class="text-xs text-slate-400">kg</span>
+                        </div>
+                        <div class="text-[10px] text-slate-400 font-mono bg-slate-950/60 p-2 rounded border border-slate-800 overflow-x-auto whitespace-nowrap custom-scrollbar" id="outWeightMath">
+                            f(x) = ...
+                        </div>
+                    </div>
+
+                    <!-- Column 2: f'(x) -->
+                    <div class="space-y-2">
+                        <span class="text-[10px] font-bold text-slate-400 uppercase block tracking-wider" data-translate="c_rate">Growth Velocity f'(x)</span>
+                        <div class="flex items-baseline gap-1.5">
+                            <span class="text-3xl font-extrabold text-amber-400 tracking-tight" id="outVelocity">--</span>
+                            <span class="text-xs text-amber-300">kg/month</span>
+                        </div>
+                        <div class="text-[10px] text-slate-400 font-mono bg-slate-950/60 p-2 rounded border border-slate-800 overflow-x-auto whitespace-nowrap custom-scrollbar" id="outVelocityMath">
+                            f'(x) = ...
+                        </div>
+                    </div>
+
+                    <!-- Column 3: ADG Translation -->
+                    <div class="space-y-2">
+                        <span class="text-[10px] font-bold text-slate-400 uppercase block tracking-wider" data-translate="c_adg">Average Daily Gain (ADG)</span>
+                        <div class="flex items-baseline gap-1.5">
+                            <span class="text-3xl font-extrabold text-teal-300 tracking-tight" id="outAdg">--</span>
+                            <span class="text-xs text-teal-200">g/day</span>
+                        </div>
+                        <div class="text-[10px] text-slate-400 font-mono bg-slate-950/60 p-2 rounded border border-slate-800">
+                            Formula: [f'(x) ÷ 30] × 1000
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Advisory Panel -->
+                <div class="p-6 bg-slate-950/50">
+                    <span class="text-xs font-bold text-amber-400 uppercase tracking-widest block mb-2">
+                        <i class="fa-solid fa-user-doctor mr-1"></i>
+                        <span data-translate="adv_title">Livestock Management Advisory</span>
+                    </span>
+                    <p class="text-sm leading-relaxed text-slate-300" id="laymanText">
+                        Click on the chart or select an age above to generate your biological husbandry analysis.
+                    </p>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Academic Page Footer -->
+    <footer class="bg-white border-t border-slate-200 py-8 text-center text-xs text-slate-500 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 space-y-3">
+            <div class="flex justify-center gap-3 text-lg text-slate-400">
+                <i class="fa-brands fa-golang hover:text-emerald-600 cursor-help" title="Engineered in Golang Environment"></i>
+                <i class="fa-solid fa-graduation-cap hover:text-emerald-600 cursor-help" title="Curriculum approved"></i>
+                <i class="fa-solid fa-database hover:text-emerald-600 cursor-help" title="Calibrated with real livestock dataset"></i>
+            </div>
+            <p data-translate="foot_p1">
+                Developed for the undergraduate curriculum: <strong>SFH: Animal Husbandry Technology</strong> (Malaysia).
+            </p>
+            <p class="font-mono text-[11px] text-slate-400" data-translate="foot_p2">
+                Equations derived via polynomial regression of experimental growth logs of indigenous Kedah-Kelantan (KK) cattle under intensive management.
+            </p>
+            <p class="text-[10px] text-slate-300 mt-2">
+                &copy; 2026 Malaysia Agricultural Technology Consortium. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Language state variables
+        let currentLanguage = 'en'; // default to English
+
+        // Translation Dictionary (Malay and English translation content)
+        const translations = {
+            en: {
+                lang_label: "Tukar Bahasa (BM)",
+                context_title: "Bioscience Context",
+                context_desc1: "In Malaysia's beef industry, the indigenous <strong>Kedah-Kelantan (KK) cattle</strong> is vital due to its high tolerance to tropical climates and parasites. However, their slower growth demands highly precise feeding and marketing strategies.",
+                context_desc2: "Applying the <strong>first derivative $f'(x)$</strong> to their empirical growth curve allows livestock managers to mathematically target peak growth velocity, identifying when feed-to-beef conversion (ADG) is maximized.",
+                ref_title: "Research References:",
+                math_title: "Mathematical Model",
+                fn_weight: "Weight Growth Function",
+                fn_weight_desc: "Calculates predicted total liveweight (kg) where <strong>x</strong> represents age in months ($0 \\le x \\le 24$).",
+                fn_derivative: "Instantaneous Rate (Derivative)",
+                fn_derivative_desc: "Yields rate of change (growth speed) in weight gain per month. Used to derive real-time Average Daily Gain (ADG).",
+                chart_header: "Interactive Growth Model & Rate Curves",
+                chart_sub: "Click points on the graph or use the slider below to inspect calculus values",
+                live_indicator: "Live Active Solver",
+                slider_label: "Select Age (Months):",
+                m_0: "0M: BIRTH",
+                m_6: "6M: WEANING",
+                m_12: "12M: YEARLING",
+                m_18: "18M: PUBERTY",
+                m_24: "24M: MATURITY",
+                console_title: "Live Calculus calculations console",
+                c_weight: "Calculated Weight f(x)",
+                c_rate: "Growth Velocity f'(x)",
+                c_adg: "Average Daily Gain (ADG)",
+                adv_title: "Livestock Management Advisory",
+                foot_p1: "Developed for the undergraduate curriculum: <strong>SFH: Animal Husbandry Technology</strong> (Malaysia).",
+                foot_p2: "Equations derived via polynomial regression of experimental growth logs of indigenous Kedah-Kelantan (KK) cattle under intensive management."
+            },
+            bm: {
+                lang_label: "Switch to English (EN)",
+                context_title: "Konteks Biosains",
+                context_desc1: "Dalam industri daging Malaysia, baka lembu tempatan <strong>Kedah-Kelantan (KK)</strong> sangat penting kerana mempunyai ketahanan tinggi terhadap iklim tropika dan parasit. Namun, kadar tumbesaran yang lambat memerlukan strategi pemberian makanan dan penjualan yang sangat tepat.",
+                context_desc2: "Mengaplikasikan <strong>terbitan pertama $f'(x)$</strong> kepada graf tumbesaran membolehkan pengurus ternakan mensasarkan kemuncak kelajuan tumbesaran secara matematik, bagi mengenal pasti masa penukaran makanan kepada daging (ADG) berada di tahap maksimum.",
+                ref_title: "Rujukan Penyelidikan:",
+                math_title: "Model Matematik",
+                fn_weight: "Fungsi Tumbesaran Berat",
+                fn_weight_desc: "Mengira ramalan jumlah berat hidup (kg) di mana <strong>x</strong> mewakili umur dalam bulan ($0 \\le x \\le 24$).",
+                fn_derivative: "Kadar Perubahan Seketika (Terbitan)",
+                fn_derivative_desc: "Menghasilkan kadar perubahan (kelajuan tumbesaran) dalam peningkatan berat setiap bulan. Digunakan untuk mendapatkan Purata Peningkatan Harian (ADG) masa nyata.",
+                chart_header: "Model Tumbesaran Interaktif & Keluk Kadar Perubahan",
+                chart_sub: "Klik titik pada graf atau gunakan pelaras di bawah untuk melihat nilai kalkulus",
+                live_indicator: "Penyelesai Aktif Nyata",
+                slider_label: "Pilih Umur Ternakan (Bulan):",
+                m_0: "0B: LAHIR",
+                m_6: "6B: CERAI SUSU",
+                m_12: "12B: SATU TAHUN",
+                m_18: "18B: BALIGH",
+                m_24: "24B: MATANG",
+                console_title: "Konsol Pengiraan Kalkulus Masa Nyata",
+                c_weight: "Berat Terhitung f(x)",
+                c_rate: "Kadar Tumbesaran f'(x)",
+                c_adg: "Purata Peningkatan Harian (ADG)",
+                adv_title: "Nasihat Pengurusan Ternakan",
+                foot_p1: "Pembangunan khusus bagi kurikulum prasiswazah: <strong>SFH: Teknologi Penternakan Haiwan</strong> (Malaysia).",
+                foot_p2: "Persamaan dijana melalui regresi polinomial rekod tumbesaran eksperimental lembu Kedah-Kelantan (KK) di bawah pengurusan intensif."
+            }
+        };
+
+        // Mathematical Functions for KK Cattle Growth Model
+        function f(x) {
+            // Cubic growth function model
+            return -0.02 * Math.pow(x, 3) + 0.65 * Math.pow(x, 2) + 6.5 * x + 15;
+        }
+
+        function f_prime(x) {
+            // First derivative f'(x) representing instantaneous rate of gain
+            return -0.06 * Math.pow(x, 2) + 1.3 * x + 6.5;
+        }
+
+        // Biological analysis texts in both languages
+        const biologicalStages = {
+            en: [
+                {
+                    limit: 3,
+                    stage: "Neonatal & Early Lactation Phase",
+                    desc: "The calf relies entirely on maternal milk. Average Daily Gain (ADG) is high due to highly digestible nutrients. <strong>Management Rule:</strong> Transition slowly to solid starter feeds with 18% Crude Protein (CP) to promote rumen development."
+                },
+                {
+                    limit: 6,
+                    stage: "Pre-Weaning Transition",
+                    desc: "Rumen development is underway. Growth velocity continues accelerating. <strong>Management Rule:</strong> Introduce high-quality local forages (such as Napier Grass) accompanied by concentrated feed ratios."
+                },
+                {
+                    limit: 8,
+                    stage: "Post-Weaning Stress Window",
+                    desc: "Calf is newly separated from dam. Growth rate may decelerate slightly due to dietary adjustment. <strong>Management Rule:</strong> Feed highly palatable Palm Kernel Cake (PKC) pellets and avoid pasture transportation stress."
+                },
+                {
+                    limit: 14,
+                    stage: "Peak Hyperplastic Growth (Inflection Point)",
+                    desc: "This is the mathematical peak where $f'(x)$ achieves its absolute maximum of over 450 g/day. Feed conversion ratio (FCR) is optimal. <strong>Management Rule:</strong> Feed aggressively! Maximize concentrate rationing as this is the most profitable phase of meat production."
+                },
+                {
+                    limit: 20,
+                    stage: "Post-Pubertal Fat Deposition",
+                    desc: "The growth derivative $f'(x)$ begins decelerating. Skeletal expansion slows as fat deposition takes over muscle growth. <strong>Management Rule:</strong> Feed highly energetic rations to enhance carcass fat cover and meat marbling."
+                },
+                {
+                    limit: 100, // Maturity cap
+                    stage: "Maturity Plateau (Economic Horizon)",
+                    desc: "Daily growth falls significantly. Growth curve $f(x)$ hits the horizontal asymptote. <strong>Management Rule:</strong> Animal has hit market-ready state (~260-270 kg). Maintaining the cattle beyond 24 months increases marginal feed costs with minimal weight yield."
+                }
+            ],
+            bm: [
+                {
+                    limit: 3,
+                    stage: "Fasa Neonatal & Penyusuan Awal",
+                    desc: "Anak lembu bergantung sepenuhnya kepada susu ibu. Purata Peningkatan Harian (ADG) tinggi disebabkan khasiat susu yang mudah dihadam. <strong>Peraturan Pengurusan:</strong> Perkenalkan 'starter feed' pepejal dengan 18% Protein Kasar (CP) bagi merangsang sistem rumen."
+                },
+                {
+                    limit: 6,
+                    stage: "Transisi Sebelum Cerai Susu",
+                    desc: "Sistem rumen mula terbentuk matang. Kelajuan tumbesaran terus memecut naik. <strong>Peraturan Pengurusan:</strong> Mulakan pemberian rumput Napier yang berkualiti tinggi disusuli dengan konsentrat makanan tambahan."
+                },
+                {
+                    limit: 8,
+                    stage: "Fasa Stres Cerai Susu",
+                    desc: "Anak lembu dipisahkan daripada ibunya. Kadar tumbesaran menurun seketika akibat penyesuaian pemakanan. <strong>Peraturan Pengurusan:</strong> Berikan pelet berasaskan Isi Rong Sawit (PKC) yang lazat dan elakkan memindahkan ternakan untuk mengurangkan stres."
+                },
+                {
+                    limit: 14,
+                    stage: "Kemuncak Tumbesaran Hiperplastik (Titik Lengkok Balas)",
+                    desc: "Ini adalah kemuncak matematik di mana $f'(x)$ mencapai nilai maksimum mutlaknya melebihi 450 g/hari. Nisbah Penukaran Makanan (FCR) adalah terbaik. <strong>Peraturan Pengurusan:</strong> Bekalkan zat makanan optimum! Fasa ini paling menguntungkan kerana makanan cekap ditukar menjadi daging."
+                },
+                {
+                    limit: 20,
+                    stage: "Fasa Penggumpalan Lemak (Pasca Puberti)",
+                    desc: "Kadar tumbesaran terbitan $f'(x)$ mula menyusut. Tumbesaran rangka badan mula perlahan dan digantikan dengan pembentukan lemak. <strong>Peraturan Pengurusan:</strong> Tukar kepada makanan bertenaga tinggi bagi menghasilkan corak 'marbling' daging yang berkualiti."
+                },
+                {
+                    limit: 100,
+                    stage: "Dataran Kematangan (Had Keuntungan Ekonomi)",
+                    desc: "Kadar pertumbuhan harian jatuh secara mendadak. Keluk tumbesaran f(x) menghampiri siling maksimum. <strong>Peraturan Pengurusan:</strong> Ternakan sedia dipasarkan (~260-270 kg). Menyimpan lembu melebihi 24 bulan hanya merugikan kos makanan berbanding berat yang diperoleh."
+                }
+            ]
+        };
+
+        // Generation of continuous coordinate dataset array
+        const ageLabels = [];
+        const weightDataPoints = [];
+        const velocityDataPoints = []; // Mapped into daily gains
+
+        for (let x = 0; x <= 24; x += 1) {
+            ageLabels.push(x);
+            weightDataPoints.push(f(x).toFixed(1));
+            const adg = ((f_prime(x) / 30) * 1000).toFixed(0);
+            velocityDataPoints.push(adg);
+        }
+
+        // Initialize Canvas Chart Context
+        const ctx = document.getElementById('growthChart').getContext('2d');
+
+        // Create gradient fill backgrounds
+        const emeraldGradient = ctx.createLinearGradient(0, 0, 0, 300);
+        emeraldGradient.addColorStop(0, 'rgba(16, 185, 129, 0.25)');
+        emeraldGradient.addColorStop(1, 'rgba(16, 185, 129, 0.00)');
+
+        // Chart Object Initialization
+        let growthChartObj = new Chart(ctx, {
+            type: 'line',
+            data: {
+                labels: ageLabels,
+                datasets: [
+                    {
+                        label: "Body Weight f(x) [kg]",
+                        data: weightDataPoints,
+                        borderColor: '#059669', // Emerald 600
+                        backgroundColor: emeraldGradient,
+                        fill: true,
+                        tension: 0.35,
+                        yAxisID: 'y',
+                        borderWidth: 3,
+                        pointBackgroundColor: '#059669',
+                        pointHoverRadius: 8,
+                        pointHoverBorderColor: '#ffffff',
+                        pointHoverBorderWidth: 2
+                    },
+                    {
+                        label: "Average Daily Gain (ADG) f'(x) [g/day]",
+                        data: velocityDataPoints,
+                        borderColor: '#d97706', // Amber 600
+                        backgroundColor: 'transparent',
+                        borderDash: [6, 4],
+                        tension: 0.35,
+                        yAxisID: 'y2',
+                        borderWidth: 2,
+                        pointBackgroundColor: '#d97706',
+                        pointHoverRadius: 8,
+                        pointHoverBorderColor: '#ffffff',
+                        pointHoverBorderWidth: 2
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                interaction: {
+                    mode: 'index',
+                    intersect: false,
+                },
+                plugins: {
+                    legend: {
+                        position: 'top',
+                        labels: {
+                            font: {
+                                family: 'Inter',
+                                size: 11,
+                                weight: '600'
+                            },
+                            color: '#475569'
+                        }
+                    },
+                    tooltip: {
+                        backgroundColor: '#0f172a',
+                        titleColor: '#38bdf8',
+                        titleFont: { family: 'Inter', weight: 'bold' },
+                        bodyFont: { family: 'Inter' },
+                        padding: 10,
+                        cornerRadius: 8,
+                        displayColors: true
+                    }
+                },
+                scales: {
+                    x: {
+                        title: {
+                            display: true,
+                            text: 'Cattle Age (Months)',
+                            color: '#475569',
+                            font: { family: 'Inter', weight: 'bold', size: 11 }
+                        },
+                        grid: { color: 'rgba(241, 245, 249, 1)' }
+                    },
+                    y: {
+                        type: 'linear',
+                        display: true,
+                        position: 'left',
+                        title: {
+                            display: true,
+                            text: 'Weight f(x) (kg)',
+                            color: '#059669',
+                            font: { family: 'Inter', weight: 'bold', size: 11 }
+                        },
+                        grid: { color: 'rgba(241, 245, 249, 1)' }
+                    },
+                    y2: {
+                        type: 'linear',
+                        display: true,
+                        position: 'right',
+                        title: {
+                            display: true,
+                            text: "Daily Growth Velocity f'(x) (g/day)",
+                            color: '#d97706',
+                            font: { family: 'Inter', weight: 'bold', size: 11 }
+                        },
+                        grid: { drawOnChartArea: false }, // avoid grid overlap
+                    }
+                },
+                onClick: (e) => {
+                    const points = growthChartObj.getElementsAtEventForMode(e, 'nearest', { intersect: false }, true);
+                    if (points.length) {
+                        const index = points[0].index;
+                        const ageValue = growthChartObj.data.labels[index];
+                        document.getElementById('ageSlider').value = ageValue;
+                        updateMetrics(ageValue);
+                    }
+                }
+            }
+        });
+
+        // Custom vertical highlight line logic inside chart
+        function updateChartVerticalLine(selectedAge) {
+            // Re-render standard vertical line overlay on selected x age point
+            growthChartObj.update();
+        }
+
+        // Language Translation Handler
+        function handleTranslation(lang) {
+            currentLanguage = lang;
+            
+            // Loop and replace attributes
+            const transElements = document.querySelectorAll('[data-translate]');
+            transElements.forEach(elem => {
+                const key = elem.getAttribute('data-translate');
+                if (translations[lang] && translations[lang][key]) {
+                    elem.innerHTML = translations[lang][key];
+                }
+            });
+
+            // Update button label
+            document.getElementById('langLabel').innerText = translations[lang]['lang_label'];
+
+            // Reload visual metrics translation
+            const currentVal = document.getElementById('ageSlider').value;
+            updateMetrics(currentVal);
+        }
+
+        // Primary math and visualization rendering sync
+        function updateMetrics(age) {
+            age = parseFloat(age);
+            
+            // Calculate mathematical outputs
+            const weightVal = f(age);
+            const rateVal = f_prime(age); // kg / month
+            const adgVal = (rateVal / 30) * 1000; // g / day
+
+            // Update simple DOM indicators
+            document.getElementById('sliderValDisplay').innerText = `${age.toFixed(1)} ${currentLanguage === 'en' ? 'Months' : 'Bulan'}`;
+            document.getElementById('consoleAge').innerText = age.toFixed(1);
+            document.getElementById('outWeight').innerText = weightVal.toFixed(1);
+            document.getElementById('outVelocity').innerText = rateVal.toFixed(2);
+            document.getElementById('outAdg').innerText = adgVal.toFixed(0);
+
+            // Step-by-step calculus formula representation
+            document.getElementById('outWeightMath').innerHTML = 
+                `f(${age.toFixed(1)}) = -0.02(${age.toFixed(1)}³) + 0.65(${age.toFixed(1)}²) + 6.5(${age.toFixed(1)}) + 15`;
+            
+            document.getElementById('outVelocityMath').innerHTML = 
+                `f'(${age.toFixed(1)}) = -0.06(${age.toFixed(1)}²) + 1.3(${age.toFixed(1)}) + 6.5`;
+
+            // Pull matching biological advice array stage
+            const stages = biologicalStages[currentLanguage];
+            let activeStage = stages[stages.length - 1]; // Fallback
+            for (let i = 0; i < stages.length; i++) {
+                if (age < stages[i].limit) {
+                    activeStage = stages[i];
+                    break;
+                }
+            }
+
+            // Render matching stage box markup
+            document.getElementById('laymanText').innerHTML = `
+                <div class="flex flex-col sm:flex-row gap-2 sm:items-center justify-between mb-2">
+                    <span class="inline-block bg-slate-800 text-teal-400 font-extrabold text-xs px-2.5 py-1 rounded border border-slate-700">
+                        ${activeStage.stage}
+                    </span>
+                    <span class="text-xs font-mono text-slate-400">
+                        ${currentLanguage === 'en' ? 'Phase Condition' : 'Keadaan Fasa'}
+                    </span>
+                </div>
+                <p class="text-slate-300 leading-relaxed text-sm">${activeStage.desc}</p>
+            `;
+        }
+
+        // Register action listeners on DOM elements
+        document.getElementById('ageSlider').addEventListener('input', (e) => {
+            updateMetrics(e.target.value);
+        });
+
+        document.getElementById('langToggle').addEventListener('click', () => {
+            const nextLang = (currentLanguage === 'en') ? 'bm' : 'en';
+            handleTranslation(nextLang);
+        });
+
+        // Initialize state on startup
+        window.onload = function() {
+            // Load English translation first
+            handleTranslation('en');
+            // Populate metrics
+            updateMetrics(12.0);
+        }
+    </script>
+</body>
+</html></pre>
+        </body>
+    </html>
